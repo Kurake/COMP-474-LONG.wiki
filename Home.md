@@ -1,1 +1,2 @@
-Welcome to the COMP-474-LONG wiki!
+COMP 474 Project - Option A
+By Clark Long, 40183902 
